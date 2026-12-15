@@ -1,3 +1,3 @@
 # hello-github
 はじめてのpush
-ブランチで追加
+Bに変更
